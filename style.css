@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url(https://img.freepik.com/premium-photo/soft-colors-gradient-transitions-abstract-white-background_1097558-41612.jpg?semt=ais_hybrid&w=740&q=80);
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+}
+.container {
+  text-align: center;
+  
+  color: rgb(10, 58, 121);
+}
+
+.calculator {
+  width: 340px;
+  background: rgb(17, 34, 56);
+  border-style: double;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+#display {
+  width: 280px;
+  height: 50px;
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: right;
+  padding: 5px;
+  border-radius: 20px;
+  background: #f0f0f0;
+  margin-left: 10px;
+}
+
+button {
+  width: 60px;
+  height: 60px;
+  margin: 5px;
+  font-size: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 20px;
+  border: 5px solid #333;
+  background: rgb(194, 182, 167);
+  margin-left: 5px;
+}
+#button {
+  width: 130px;
+  margin-left: 8px;
+}
